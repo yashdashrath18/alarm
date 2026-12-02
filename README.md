@@ -1,4 +1,6 @@
-# Alarm — Wake up gently
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Alarm banner" width="100%">
+</p>
 
 Alarm is an alarm app prototype designed around waking up gently instead of being shouted awake.
 
