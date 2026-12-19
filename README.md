@@ -18,6 +18,14 @@ Alarm is an alarm app prototype designed around waking up gently instead of bein
 
 Working prototype, built November 2026. Stated honestly inside the app: if the app is fully closed it cannot ring like a built-in alarm.
 
+## Permission and scheduling audit, 19 December 2026
+
+- Exactly four Android permissions, each tied to a feature: notifications, exact alarms, vibration, and rescheduling after reboot.
+- Exact-alarm permission is checked and requested in the app, with the Android 14 denied-by-default case shown honestly in the checklist.
+- One local notification is scheduled per enabled alarm at its next ring; stale schedules are cancelled first, repeats reschedule after dismissal.
+- Stated limit: if the app is fully closed, Android may delay or block the alert, and a missed time is recorded as Missed, never as rung.
+- No analytics, tracking, ads, or network calls. On-device ringing test still pending, so no device claim is made here.
+
 ## Showcase only
 
 This repository is a showcase. It contains no source code and no build files, and nothing here is open source. The screenshot(s) above are showcase images only. See NOTICE.md.
